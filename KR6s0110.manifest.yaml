@@ -1,0 +1,143 @@
+canonical_identifier: bkk:krp/KR6s0110/v1
+canonical_location: https://kanripo.org/bkk/KR6s0110/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 靈巖寺和尚請來法門道具等目錄
+  identifiers:
+    alt_id:
+    - T55n2164
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T55/T55n2164.xml
+    old_id: T55n2164
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit2
+- short: 乙
+  label: 乙
+  source_xml_id: wit3
+- short: 丙
+  label: 丙
+  source_xml_id: wit1
+- short: 原
+  label: 原
+  source_xml_id: wit4
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0110_000.yaml, hash: 'sha256:db7be7c49d5e2ff752c80c66dc98988add72f0aee2b9146fbc7f9fa18befb19b'}
+  - {seq: 1, filename: KR6s0110_001.yaml, hash: 'sha256:94a89d8df6cfe489dcd4cbc89c207fa8455e57d31cc6a9e77a8f93ed34e62354'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6s0110_001.markers.yaml, hash: 'sha256:0bd38e7c492d5cfb95ba85620267af9cec3e7df797d533c743698d9f86439ea8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0110_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2360
+  label: '靈巖寺和尚請來法門道具等
+
+    目錄'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0110_T_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 上表
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0110_T_001-mulu-2
+    span:
+    - body
+    - 512
+    - 512
+  label: 入唐沙門圓行承和六年請來經佛道具目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0110_T_001-mulu-3
+    span:
+    - body
+    - 616
+    - 616
+  label: 新請來真言經法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0110_T_001-mulu-4
+    span:
+    - body
+    - 1161
+    - 1161
+  label: 梵字
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0110_T_001-mulu-5
+    span:
+    - body
+    - 1233
+    - 1233
+  label: 顯教經論疏章等
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0110_T_001-mulu-6
+    span:
+    - body
+    - 1785
+    - 1785
+  label: 佛舍利三千餘粒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0110_T_001-mulu-7
+    span:
+    - body
+    - 1836
+    - 1836
+  label: 付屬物
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0110_T_001-mulu-8
+    span:
+    - body
+    - 1894
+    - 1894
+  label: 佛像曼荼羅圖樣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0110_T_001-mulu-9
+    span:
+    - body
+    - 2039
+    - 2039
+  label: 道具
+  type: mulu
+  level: 1
+hash: sha256:54fa598f9d4174a2ff79638bbc3f05e48f7ef4c7b412a4c4840300f5fcd95d6a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

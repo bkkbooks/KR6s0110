@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0110/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 靈巖寺和尚請來法門道具等目錄
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T55/T55n2164.xml
+    old_id: T55n2164
+hash: sha256:db7be7c49d5e2ff752c80c66dc98988add72f0aee2b9146fbc7f9fa18befb19b
