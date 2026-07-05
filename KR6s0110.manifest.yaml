@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6s0110_000.yaml, hash: 'sha256:db7be7c49d5e2ff752c80c66dc98988add72f0aee2b9146fbc7f9fa18befb19b'}
-  - {seq: 1, filename: KR6s0110_001.yaml, hash: 'sha256:94a89d8df6cfe489dcd4cbc89c207fa8455e57d31cc6a9e77a8f93ed34e62354'}
+  - {seq: 1, filename: KR6s0110_001.yaml, hash: 'sha256:adb1006897d944b77ac6c5c5d0b6b6267359b4834b4bff2b5bc65e3b1a7d8287'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6s0110_001.markers.yaml, hash: 'sha256:0bd38e7c492d5cfb95ba85620267af9cec3e7df797d533c743698d9f86439ea8'}
+  - {seq: 0, role: markers, filename: assets/KR6s0110_000.markers.yaml, hash: 'sha256:1e41437c096460240ff21a3b53d54c4a82084940928bf446eed4500111403bb1'}
+  - {seq: 1, role: markers, filename: assets/KR6s0110_001.markers.yaml, hash: 'sha256:a8bed01bac5ef5d8a44edfade4c1074be190e5aa7614c403c0c27e2f5de73c3c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -137,7 +138,4 @@ table_of_contents:
   label: 道具
   type: mulu
   level: 1
-hash: sha256:54fa598f9d4174a2ff79638bbc3f05e48f7ef4c7b412a4c4840300f5fcd95d6a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:111e6f0da9b6f752dd3dfe254afdcf7e891be1a9d0a653f053d720df493cd0c2
