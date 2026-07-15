@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6s0110/v1
 canonical_location: https://kanripo.org/bkk/KR6s0110/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 靈巖寺和尚請來法門道具等目錄
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6s0110_000.yaml, hash: 'sha256:db7be7c49d5e2ff752c80c66dc98988add72f0aee2b9146fbc7f9fa18befb19b'}
-  - {seq: 1, filename: KR6s0110_001.yaml, hash: 'sha256:adb1006897d944b77ac6c5c5d0b6b6267359b4834b4bff2b5bc65e3b1a7d8287'}
+  - {seq: 1, filename: KR6s0110_001.yaml, hash: 'sha256:39e5ed658f6f66f20523211f9b6b46b94e1556c4e3be50289582b53b5844dc30'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6s0110_000.markers.yaml, hash: 'sha256:1e41437c096460240ff21a3b53d54c4a82084940928bf446eed4500111403bb1'}
-  - {seq: 1, role: markers, filename: assets/KR6s0110_001.markers.yaml, hash: 'sha256:a8bed01bac5ef5d8a44edfade4c1074be190e5aa7614c403c0c27e2f5de73c3c'}
+  - {seq: 1, role: markers, filename: assets/KR6s0110_001.markers.yaml, hash: 'sha256:6c2d0b4d3e580c871af7ae5ff0272d534cf1011456a26d4da24af429fd60db07'}
 table_of_contents:
 - ref:
     seq: 1
@@ -138,4 +138,7 @@ table_of_contents:
   label: 道具
   type: mulu
   level: 1
-hash: sha256:111e6f0da9b6f752dd3dfe254afdcf7e891be1a9d0a653f053d720df493cd0c2
+hash: sha256:98d2f7f81c920819e460e85ef233ad1df57e7dddffc98cd38efe25f7402af470
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
